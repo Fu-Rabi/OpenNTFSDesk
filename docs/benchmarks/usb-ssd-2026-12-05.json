@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-05",
+  "platform": "Apple M5, macOS 27.2.1",
+  "medium": "480 GB SSD-PLU3 USB SSD",
+  "negotiated_usb_gbit_s": 5,
+  "drivers": {
+    "open": "Open NTFS Desk 0.4.0 release"
+  },
+  "application_visible": {
+    "open": {
+      "first_bulk_bytes": 536870912,
+      "first_bulk_seconds": 2.983429,
+      "first_small_files": 128,
+      "first_small_seconds": 1.019678,
+      "second_bulk_bytes": 402653184,
+      "second_bulk_seconds": 1.970456,
+      "second_small_files": 32,
+      "second_small_seconds": 0.158492,
+      "reopened_512_mib_read_and_hash_seconds": 5.683943,
+      "edit_through_close_seconds": {
+        "1": 8.080522,
+        "64": 60.534119
+      }
+    }
+  },
+  "controlled_payload_bytes": 536870912,
+  "controlled_copies_in_order": [
+    {
+      "driver": "open",
+      "n": 1,
+      "copy_through_close_s": 8.328834,
+      "file_close_s": 8.262384,
+      "pre_unmount_check_s": 0.012171,
+      "diskutil_unmount_s": 0.139858,
+      "release_observation_s": 0.011794,
+      "combined_s": 8.492657,
+      "device_at_close": {
+        "bytes_read": 39354368,
+        "bytes_written": 547520512,
+        "operations_read": 2402,
+        "operations_write": 33418,
+        "errors_read": 0,
+        "errors_write": 0
+      },
+      "device_at_release": {
+        "bytes_read": 39370752,
+        "bytes_written": 547831808,
+        "operations_read": 2403,
+        "operations_write": 33437,
+        "errors_read": 0,
+        "errors_write": 0
+      },
+      "sha256_verification": "Independent readback after clean unmount and remount against the host source"
+    },
+    {
+      "driver": "open",
+      "n": 2,
+      "copy_through_close_s": 5.800116,
+      "file_close_s": 5.737073,
+      "pre_unmount_check_s": 0.011969,
+      "diskutil_unmount_s": 0.127629,
+      "release_observation_s": 0.008663,
+      "combined_s": 5.948377,
+      "device_at_close": {
+        "bytes_read": 22806528,
+        "bytes_written": 546439168,
+        "operations_read": 1392,
+        "operations_write": 33352,
+        "errors_read": 0,
+        "errors_write": 0
+      },
+      "device_at_release": {
+        "bytes_read": 22839296,
+        "bytes_written": 546816000,
+        "operations_read": 1394,
+        "operations_write": 33375,
+        "errors_read": 0,
+        "errors_write": 0
+      },
+      "sha256_verification": "Independent readback after clean unmount and remount against the host source"
+    }
+  ],
+  "controlled_random_edits": {
+    "operations": 128,
+    "bytes_per_operation": 4096,
+    "workers": 1,
+    "per_driver": {
+      "open": {
+        "request_bytes": 524288,
+        "through_close_s": 11.540686,
+        "before_unmount_s": 0.013179,
+        "unmount_s": 0.129687,
+        "release_observation_s": 0.009271,
+        "combined_s": 11.692823,
+        "device_at_close": {
+          "bytes_read": 566280192,
+          "bytes_written": 547717120,
+          "operations_read": 34563,
+          "operations_write": 33430,
+          "errors_read": 0,
+          "errors_write": 0
+        },
+        "device_at_release": {
+          "bytes_read": 566312960,
+          "bytes_written": 548044800,
+          "operations_read": 34565,
+          "operations_write": 33450,
+          "errors_read": 0,
+          "errors_write": 0
+        },
+        "sha256_verification": "Independent full-file readback after clean unmount and remount against the edited host reference"
+      }
+    }
+  },
+  "independent_sha256_after_remount": {
+    "files": 164,
+    "bytes": 940179456,
+    "method": "Independent readback after clean unmount and remount against host-generated SHA-256 manifests"
+  }
+}

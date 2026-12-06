@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "platform": "Apple M5, macOS 27.2.1",
+  "engine_source": "Open NTFS Desk 0.4.0",
+  "engine_c_sha256": "b8ba29daf4501e5b9774656b3a2d352fc0ddfc3cc4d4cd7bd943f693bfafc5c4",
+  "payload_bytes": 536870912,
+  "input_chunk_bytes": 262144,
+  "desk_write_calls_per_arm": 2048,
+  "verified_runs": [
+    {
+      "order": [
+        "regular",
+        "block"
+      ],
+      "phases_ms": {
+        "block": {
+          "open": 0.65,
+          "import": 794.973,
+          "close": 0.415
+        },
+        "regular": {
+          "open": 6.802,
+          "import": 46.4,
+          "close": 268.345
+        }
+      }
+    },
+    {
+      "order": [
+        "block",
+        "regular"
+      ],
+      "phases_ms": {
+        "block": {
+          "open": 0.695,
+          "import": 826.901,
+          "close": 2.465
+        },
+        "regular": {
+          "open": 4.725,
+          "import": 42.528,
+          "close": 283.486
+        }
+      }
+    },
+    {
+      "order": [
+        "block",
+        "regular"
+      ],
+      "phases_ms": {
+        "block": {
+          "open": 0.77,
+          "import": 823.912,
+          "close": 3.824
+        },
+        "regular": {
+          "open": 4.307,
+          "import": 42.214,
+          "close": 271.751
+        }
+      }
+    },
+    {
+      "order": [
+        "regular",
+        "block"
+      ],
+      "phases_ms": {
+        "block": {
+          "open": 0.712,
+          "import": 803.628,
+          "close": 0.185
+        },
+        "regular": {
+          "open": 4.659,
+          "import": 45.988,
+          "close": 278.179
+        }
+      }
+    }
+  ],
+  "import_pwrite_nonempty_buckets_each_arm": [
+    {
+      "max_request_bytes": 512,
+      "calls": 1,
+      "requested_bytes": 1,
+      "completed_bytes": 1
+    },
+    {
+      "max_request_bytes": 4096,
+      "calls": 8241,
+      "requested_bytes": 33687544,
+      "completed_bytes": 33687544
+    },
+    {
+      "max_request_bytes": 65536,
+      "calls": 1,
+      "requested_bytes": 57344,
+      "completed_bytes": 57344
+    },
+    {
+      "max_request_bytes": 262144,
+      "calls": 2048,
+      "requested_bytes": 536813568,
+      "completed_bytes": 536813568
+    }
+  ],
+  "close_pwrite_calls_each_arm": 7,
+  "close_sync_callbacks_each_arm": 3,
+  "all_arms": {
+    "short_transfers": 0,
+    "io_errors": 0,
+    "sync_errors": 0,
+    "close_errors": 0,
+    "independent_sha256": true,
+    "ntfsfix_no_action": true
+  }
+}
